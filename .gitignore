@@ -1,0 +1,6 @@
+.vscode/
+.idea/
+*.log
+todo.txt
+# If you have sensitive DB info, normally you ignore db.php, but for this demo/school project it's likely okay.
+# backend/db.php
